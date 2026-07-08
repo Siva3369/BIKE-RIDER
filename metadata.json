@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Ride Accepter",
+  "description": "An automated ride accepting utility for Ola, Rapido and Uber India rideshare drivers. Features instant auto-accept, customizable rates-per-km/minute filters, and a real-time Indian dispatch simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
